@@ -1,5 +1,8 @@
-I made a custom Pc case, because it is something that I have been wanting to make for a while, even before I knew what Half Life existed. I'd watch videos by tech youtubers making their own cases and I've really wanted to do that as well.
-The case is made up of several differnt componetns, indicated by the differnt colors in the 3d design. WHenI do actually print them, I will most likely split them into pieces and bind them with superglue for plastic or something similar to that.
-<img width="656" height="589" alt="FinishedProduct" src="https://github.com/user-attachments/assets/147dff3d-01e2-4282-8eb3-ec50dbcedb36" />
-This is the finished product. As you can see, there is a square base, and the back is for the powers supply. The two vertical poles and the 3 horizontal poles that run in between them are for the motherboard. The 3 poles are aligned with the height of the motherboard standoff holes. Coming out of one of the poles is the PCIe slot for the gpu.
-<img width="954" height="126" alt="BOMWeek2" src="https://github.com/user-attachments/assets/1bbe4d33-9bc8-4985-9fe1-aedc3223f4f6" />
+I designed a custom pc case but then I found out that printing it would cost $60, so I scrapped the whole idea and made something different. I decided to make a hair tie holder for my girlfirend. She always loses them and I thought it would be nice to make something functional for her as a gift.
+
+<img width="414" height="411" alt="hairtieholder" src="https://github.com/user-attachments/assets/50a2a484-8cb4-4abc-b460-5885d6819418" />
+
+It's basically a cylinder with 3 grooves in it where you can put the hair ties. There is a little divot on a part of it so you can take your finger under there to take them out more easily. Then, the big think circle in the middle is so I can put a mirror there so she can like put makeup on with it or anything, I don't really know but hopefully it's useful. 
+
+If you also want to make this, this is the bill of materials
+
