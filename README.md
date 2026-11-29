@@ -7,3 +7,6 @@ It's basically a cylinder with 3 grooves in it where you can put the hair ties. 
 If you also want to make this, this is the bill of materials
 
 <img width="956" height="136" alt="week2bom" src="https://github.com/user-attachments/assets/db870f3a-c898-4065-bf63-47589d287ba0" />
+
+And this is the link to OnShape
+https://cad.onshape.com/documents/183fca6209ef79f57a3803cb/w/dd8cf8ebcb9de24e318833f3/e/3dfcea651015370d379efddd 
