@@ -11,6 +11,7 @@ If you also want to make this, this is the bill of materials
 <img width="956" height="136" alt="week2bom" src="https://github.com/user-attachments/assets/db870f3a-c898-4065-bf63-47589d287ba0" />
 
 And this is the link to Onshape:
+
 https://cad.onshape.com/documents/183fca6209ef79f57a3803cb/w/dd8cf8ebcb9de24e318833f3/e/3dfcea651015370d379efddd 
 
 The second project that I made is a piano decoration, since she plays the piano and likes classical music.
@@ -40,3 +41,7 @@ It will look something like this, just with a lid and some legs.
 <img width="891" height="355" alt="week2bom" src="https://github.com/user-attachments/assets/1fbe0046-9091-4a98-bd71-3b9d50e29767" />
 
 Here is the BOM, although the last one is an estimate. I will update it when I do receive a reply.
+
+Here is the OnShape Link:
+
+https://cad.onshape.com/documents/183fca6209ef79f57a3803cb/w/dd8cf8ebcb9de24e318833f3/e/d62fb6e5371b52a689246215
