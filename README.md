@@ -34,9 +34,9 @@ I tried to make the internals of the piano as well, which should also just slot 
 
 Then I finished by making the lid, prop stick, and the legs, which I will superglue on afterwards, and the gift is complete. 
 
-<img width="821" height="692" alt="Piano5" src="https://github.com/user-attachments/assets/a39103df-e7e8-4091-953a-0710fa1c6c40" />
+<img width="699" height="715" alt="Piano8" src="https://github.com/user-attachments/assets/7397bc8e-380a-40c1-8320-986443cd079c" />
 
-It will look something like this, just with a lid and some legs.
+It will look something like this.
 
 <img width="891" height="355" alt="week2bom" src="https://github.com/user-attachments/assets/1fbe0046-9091-4a98-bd71-3b9d50e29767" />
 
